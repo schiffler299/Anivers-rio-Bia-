@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Parabéns, Bia Ribeiro! 💖🎉</title>
+  <meta name="description" content="Um parabéns cheio de amor, humor e fofura para a incrível Bia Ribeiro." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1:#ff8ec7;
+      --bg2:#ffd1dc;
+      --accent:#ff5aa5;
+      --ink:#35223a;
+      --card:#ffffffee;
+      --shadow:0 10px 30px rgba(0,0,0,.15);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial;
+      color:var(--ink);
+      background: radial-gradient(1200px 800px at 80% -10%, var(--bg2), transparent),
+                  radial-gradient(1200px 800px at -10% 120%, var(--bg1), transparent),
+                  linear-gradient(135deg, #ffe6ef, #fff7fb);
+      overflow-x:hidden;
+    }
+    .wrap{
+      min-height:100dvh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:clamp(16px,4vw,40px);
+      position:relative;
+    }
+    .card{
+      width:min(920px,100%);
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      position:relative;
+      overflow:hidden;
+    }
+    header{
+      padding:28px clamp(20px,4vw,40px);
+      display:flex;
+      align-items:center;
+      gap:16px;
+      background:linear-gradient(135deg,#fff, #ffe7f2 60%);
+      border-bottom:1px solid #f6d6e4;
+    }
+    .avatar{
+      width:64px;height:64px;flex:0 0 auto;
+      border-radius:50%;
+      display:grid;place-items:center;
+      font-size:28px;
+      background:#ffe0ef;border:2px solid #ffc1dd;
+      box-shadow:inset 0 2px 4px rgba(0,0,0,.05);
+    }
+    h1{
+      margin:0;
+      font-size:clamp(24px,4vw,36px);
+      line-height:1.1;
+      letter-spacing:.2px;
+    }
+    .subtitle{
+      margin:2px 0 0;
+      opacity:.8;
+      font-weight:400;
+      font-size:clamp(14px,2.3vw,16px);
+    }
+    .badge{
+      margin-left:auto;
+      background:#ffebf6;
+      color:#b0126b;
+      border:1px solid #ffc6e7;
+      padding:6px 12px;
+      border-radius:999px;
+      font-weight:600;
+      font-size:12px;
+      display:flex;align-items:center;gap:8px;
+    }
+    main{padding:28px clamp(20px,4vw,40px) 36px}
+    .hero{
+      display:grid;gap:16px;
+    }
+    .big{
+      font-size:clamp(22px,3.2vw,28px);
+      font-weight:600;
+    }
+    .type{
+      min-height:1.8em;
+      border-right:2px solid var(--accent);
+      white-space:nowrap;
+      overflow:hidden;
+    }
+    .cta{
+      display:flex;flex-wrap:wrap;gap:12px;margin-top:12px
+    }
+    button{
+      cursor:pointer;
+      border:none;
+      font-weight:700;
+      padding:14px 18px;
+      border-radius:12px;
+      transition:transform .08s ease, box-shadow .2s ease, background .2s ease;
+    }
+    .btn-primary{
+      background:var(--accent); color:#fff;
+      box-shadow:0 6px 16px rgba(255,90,165,.35);
+    }
+    .btn-primary:hover{transform:translateY(-2px)}
+    .btn-ghost{
+      background:#fff; color:var(--accent); border:2px solid #ffd2e9;
+    }
+    section{
+      margin-top:28px;
+      background:#fff;
+      border:1px solid #ffe0ef;
+      border-radius:14px;
+      padding:18px;
+    }
+    .grid{
+      display:grid; gap:14px;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    }
+    .note{
+      background:#fff6fb;border:1px dashed #ffb1d8;border-radius:12px;padding:14px;font-size:15px
+    }
+    .coupon{
+      border:2px dashed #ff9ccc; border-radius:14px; padding:16px; text-align:center;
+    }
+    .coupon h3{margin:0 0 6px}
+    .footer{
+      padding:20px; text-align:center; font-size:13px; opacity:.8
+    }
+    .sig{
+      margin-top:10px; font-weight:600
+    }
+    .sig [contenteditable]{outline: none;border-bottom:2px solid #ffd2e9;padding:0 4px}
+    /* HEART RAIN */
+    .hearts{
+      position:absolute; inset:0; pointer-events:none; overflow:hidden;
+    }
+    .heart{
+      position:absolute;
+      font-size:18px;
+      animation:float var(--dur) linear infinite;
+      opacity:.85;
+      filter:drop-shadow(0 4px 6px rgba(0,0,0,.2));
+    }
+    @keyframes float{
+      from{transform:translateY(110vh) rotate(0deg)}
+      to{transform:translateY(-10vh) rotate(360deg)}
+    }
+    /* REVEAL */
+    .hidden{display:none}
+    .reveal{opacity:0; transform:translateY(6px); transition:all .5s ease}
+    .reveal.show{opacity:1; transform:none}
+    /* SMALL NICE DETAILS */
+    .tag{
+      display:inline-flex; align-items:center; gap:8px; padding:6px 10px; border-radius:999px; background:#fff0f7; border:1px solid #ffd2e9; font-size:12px; font-weight:600
+    }
+    a.inline{color:var(--accent); text-decoration:none; border-bottom:1px dashed #ffb3d7}
+    /* MOBILE SAFE TAP TARGETS */
+    @media (max-width:480px){
+      .cta button{flex:1 1 100%}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="article" aria-label="Parabéns para Bia Ribeiro">
+      <header>
+        <div class="avatar" aria-hidden="true">🎂</div>
+        <div>
+          <h1>Parabéns, <span class="name">Bia Ribeiro</span>! 💖</h1>
+          <p class="subtitle">Hoje é dia de celebrar você com muita alegria, amor e risadas.</p>
+        </div>
+        <span class="badge"><span>✨</span> Edição fácil</span>
+      </header>
+
+      <main>
+        <div class="hero">
+          <div class="big type" id="typewriter" aria-live="polite"></div>
+          <div class="cta" role="group" aria-label="Ações">
+            <button class="btn-primary" id="openGift">Abrir meu presente 🎁</button>
+            <button class="btn-ghost" id="shareBtn" title="Compartilhar">Compartilhar 💌</button>
+          </div>
+          <div class="note">Dica: quer trocar o nome ou assinar? Clique nos textos sublinhados e edite 😉</div>
+        </div>
+
+        <section id="gift" class="hidden">
+          <div class="reveal" id="msg1">
+            <h2 style="margin:0 0 6px">Mensagem pra você, <span contenteditable="true" spellcheck="false" class="inline">Bia Ribeiro</span> 😍</h2>
+            <p style="margin:0 0 8px">
+              Que seu dia seja do jeitinho que você merece: leve, doce e cheio de momentos que fazem o coração sorrir.
+              Você ilumina tudo ao seu redor e, convenhamos, o mundo ficou muito mais bonito desde que você chegou por aqui. ✨
+            </p>
+            <p style="margin:0 0 8px">
+              Hoje a missão é simples: <strong>ser feliz sem moderação</strong>. E se bater a dúvida, a gente repete o bolo. 🍰😄
+            </p>
+          </div>
+
+          <div class="grid reveal" id="msg2">
+            <div class="coupon">
+              <h3>Vale‑abraço premium</h3>
+              <p>Resgatável a qualquer hora, quantas vezes quiser. Sem taxa, sem validade, com direito a cafuné. 🤗💆‍♀️</p>
+              <button class="btn-primary" id="redeemHug">Resgatar agora</button>
+            </div>
+            <div class="coupon">
+              <h3>Vale‑risada ilimitada</h3>
+              <p>Gargalhadas em série, piadas internas liberadas e dancinha da vitória obrigatória. 😂🕺</p>
+              <button class="btn-ghost" id="redeemLaugh">Soltar risada</button>
+            </div>
+          </div>
+
+          <section class="reveal" id="reasons">
+            <div class="tag">10 motivos pelos quais eu te adoro</div>
+            <ol style="margin:10px 0 0; padding-left:20px; line-height:1.7">
+              <li>Seu sorriso tem superpoderes de deixar tudo melhor.</li>
+              <li>Você é gentil sem fazer esforço — e isso inspira.</li>
+              <li>Seu humor é do tamanho do seu coração: gigante.</li>
+              <li>Seu abraço parece casa.</li>
+              <li>Você transforma planos simples em lembranças incríveis.</li>
+              <li>Seu jeitinho autêntico é a minha coisa favorita.</li>
+              <li>Você me ensina sobre leveza todos os dias.</li>
+              <li>Com você, cada “oi” já vira aventura.</li>
+              <li>Você é bonita por fora, brilhante por dentro.</li>
+              <li>Porque ser <em>você</em> já é motivo suficiente. 💘</li>
+            </ol>
+          </section>
+
+          <section class="reveal" id="musicBox">
+            <div class="tag">Som ambiente (opcional)</div>
+            <p style="margin:8px 0 10px">
+              Se quiser, coloque um arquivo <code>musica.mp3</code> na mesma pasta deste site para tocar aqui:
+            </p>
+            <audio id="player" controls preload="none">
+              <source src="musica.mp3" type="audio/mpeg">
+              Seu navegador não conseguiu carregar o áudio.
+            </audio>
+          </section>
+
+          <div class="sig reveal" id="signature">
+            Com carinho, <span contenteditable="true" spellcheck="false" class="inline">alguém que te ama</span> 💌
+          </div>
+        </section>
+      </main>
+      <div class="footer">Feito com ❤️ para <span class="name">Bia Ribeiro</span> • <span id="year"></span></div>
+    </div>
+
+    <!-- floating hearts layer -->
+    <div class="hearts" aria-hidden="true" id="heartsLayer"></div>
+    <!-- confetti canvas -->
+    <canvas id="confetti" width="1" height="1" aria-hidden="true" style="position:fixed;inset:0;pointer-events:none"></canvas>
+  </div>
+
+  <script>
+    // --- Helpers ---
+    const $ = (sel, root=document) => root.querySelector(sel);
+    const $$ = (sel, root=document) => [...root.querySelectorAll(sel)];
+
+    // Year
+    $('#year').textContent = new Date().getFullYear();
+
+    // Simple typewriter lines
+    const lines = [
+      "Hoje o universo tá em festa…",
+      "…porque é o dia da incrível Bia! 💫",
+      "Pronta para abrir seu presente?"
+    ];
+    const tw = $('#typewriter');
+    let iLine = 0, iChar = 0;
+    function type() {
+      if(iLine >= lines.length) return;
+      const line = lines[iLine];
+      tw.textContent = line.slice(0, iChar++);
+      if(iChar <= line.length){
+        setTimeout(type, 28 + Math.random()*60);
+      } else {
+        iLine++; iChar = 0;
+        setTimeout(()=>{ tw.textContent += (iLine<lines.length? "":""); type(); }, 650);
+      }
+    }
+    type();
+
+    // Reveal gift
+    const open = $('#openGift');
+    const gift = $('#gift');
+    open.addEventListener('click', () => {
+      gift.classList.remove('hidden');
+      setTimeout(()=> $$('#gift .reveal').forEach((el, idx)=> setTimeout(()=> el.classList.add('show'), idx*140)), 20);
+      popConfetti(450);
+    });
+
+    // Share button
+    $('#shareBtn').addEventListener('click', async () => {
+      const data = {
+        title: document.title,
+        text: 'Abre isso aqui, Bia! Fiz com carinho pra você 💖',
+        url: location.href
+      };
+      if (navigator.share) {
+        try { await navigator.share(data); } catch(e){/* user cancelled */}
+      } else {
+        await navigator.clipboard.writeText(data.url);
+        alert('Link copiado! Cole onde quiser e mande para a Bia 💌');
+      }
+    });
+
+    // Coupons
+    $('#redeemHug').addEventListener('click', () => {
+      alert('Vale‑abraço resgatado! Encontrinho obrigatório em 3… 2… 1… 🤗');
+      popConfetti(250);
+    });
+    $('#redeemLaugh').addEventListener('click', () => {
+      const laughs = ['HAHAHA!', 'Kkkkkkk!', 'Hehehe!', 'Hahaha!', '😂😂😂'];
+      alert(laughs[Math.floor(Math.random()*laughs.length)] + ' — risada liberada!');
+      popConfetti(180);
+    });
+
+    // Heart rain
+    const heartsLayer = $('#heartsLayer');
+    const heartChars = ['❤️','💖','💘','💗','💕','💞','🧁','⭐️','🌸'];
+    for(let i=0;i<24;i++){
+      const h = document.createElement('div');
+      h.className = 'heart';
+      h.textContent = heartChars[i % heartChars.length];
+      h.style.left = Math.random()*100 + 'vw';
+      h.style.animationDelay = (-Math.random()*6) + 's';
+      h.style.setProperty('--dur', (8 + Math.random()*8) + 's');
+      heartsLayer.appendChild(h);
+    }
+
+    // Confetti
+    const canvas = document.getElementById('confetti');
+    const ctx = canvas.getContext('2d');
+    function resize(){
+      canvas.width = innerWidth * devicePixelRatio;
+      canvas.height = innerHeight * devicePixelRatio;
+      ctx.scale(devicePixelRatio, devicePixelRatio);
+    }
+    addEventListener('resize', resize); resize();
+
+    let confetti = [];
+    function popConfetti(count=120){
+      const colors = ['#ff5aa5','#ff9ccc','#ffd1dc','#ffe6ef','#ffd86b','#8fd3fe','#baffc9'];
+      for(let i=0;i<count;i++){
+        confetti.push({
+          x: Math.random()*innerWidth,
+          y: -10 + Math.random()*20,
+          r: 3 + Math.random()*5,
+          s: 2 + Math.random()*3,
+          a: Math.random()*360,
+          v: Math.random()*2,
+          c: colors[(Math.random()*colors.length)|0],
+          shape: Math.random() < .3 ? 'rect' : 'circ'
+        });
+      }
+      if(!animating){ animating = true; requestAnimationFrame(loop); }
+      // auto fade
+      setTimeout(()=> confetti.splice(0, confetti.length/2 | 0), 1800);
+    }
+    let animating = false;
+    function loop(){
+      ctx.clearRect(0,0,innerWidth, innerHeight);
+      confetti.forEach(p => {
+        p.y += p.s;
+        p.x += Math.sin((p.y+p.a)/30) * 1.2;
+        p.a += p.v;
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.a*Math.PI/180);
+        ctx.fillStyle = p.c;
+        if(p.shape==='rect'){
+          ctx.fillRect(-p.r, -p.r, p.r*2, p.r*2);
+        }else{
+          ctx.beginPath(); ctx.arc(0,0,p.r,0,Math.PI*2); ctx.fill();
+        }
+        ctx.restore();
+      });
+      confetti = confetti.filter(p => p.y < innerHeight + 20);
+      if(confetti.length>0){ requestAnimationFrame(loop); }
+      else { animating = false; }
+    }
+
+    // Accessibility nicety: focus ring on keyboard nav
+    document.addEventListener('keydown', e => {
+      if(e.key === 'Tab'){ document.body.classList.add('kbd'); }
+    });
+  </script>
+</body>
+</html>
